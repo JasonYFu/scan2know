@@ -4,7 +4,7 @@ Reference implementation and result files for
 
 > **Scan2Know: Confidence-Aware Knowledge Curation from Chinese Scanned Documents
 > for Auditable Domain LLM Fine-tuning**
-> Fu Yu, Cao Ting — Wuhan Vocational College of Software and Engineering
+> Yu Fu, Ting Cao — Wuhan Vocational College of Software and Engineering
 > Submitted to *Knowledge-Based Systems*.
 
 Every number, table and figure in the paper is produced by the scripts in

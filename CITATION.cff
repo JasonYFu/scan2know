@@ -3,13 +3,13 @@ message: "If you use this code or the result files, please cite the paper (and t
 title: "Scan2Know: reference implementation and result files"
 type: software
 authors:
-  - family-names: Yu
-    given-names: Fu
+  - family-names: Fu
+    given-names: Yu
     orcid: "https://orcid.org/0009-0004-0483-1095"
     affiliation: "Wuhan Vocational College of Software and Engineering, Wuhan, China"
     email: fuyu@whvcse.edu.cn
-  - family-names: Ting
-    given-names: Cao
+  - family-names: Cao
+    given-names: Ting
     orcid: "https://orcid.org/0009-0000-5451-0856"
     affiliation: "Wuhan Vocational College of Software and Engineering, Wuhan, China"
     email: caoting@whvcse.edu.cn
@@ -30,10 +30,10 @@ preferred-citation:
   type: article
   title: "Scan2Know: Confidence-Aware Knowledge Curation from Chinese Scanned Documents for Auditable Domain LLM Fine-tuning"
   authors:
-    - family-names: Yu
-      given-names: Fu
-    - family-names: Ting
-      given-names: Cao
+    - family-names: Fu
+      given-names: Yu
+    - family-names: Cao
+      given-names: Ting
   journal: "Knowledge-Based Systems"
   year: 2026
   status: submitted
