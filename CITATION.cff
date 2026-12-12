@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or the result files, please cite the paper (and the archived release, if you used a specific version)."
 title: "Scan2Know: reference implementation and result files"
 type: software
+version: "v1.0-kbs"
+date-released: "2026-12-12"
 authors:
   - family-names: Fu
     given-names: Yu
