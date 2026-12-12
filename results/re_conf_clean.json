@@ -1,0 +1,12 @@
+{
+ "condition": "conf_clean",
+ "n_train_pairs": 5400,
+ "n_val_pairs": 1926,
+ "tp": 855,
+ "fp": 224,
+ "fn": 108,
+ "tn": 739,
+ "precision": 0.7924,
+ "recall": 0.8879,
+ "f1": 0.8374
+}

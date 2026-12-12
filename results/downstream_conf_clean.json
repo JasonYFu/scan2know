@@ -1,0 +1,26 @@
+{
+ "condition": "conf_clean",
+ "n_train": 7449,
+ "budget": 7449,
+ "per_class": {
+  "HEADER": {
+   "precision": 0.8125,
+   "recall": 0.619,
+   "f1": 0.7027
+  },
+  "QUESTION": {
+   "precision": 0.7509,
+   "recall": 0.8812,
+   "f1": 0.8108
+  },
+  "ANSWER": {
+   "precision": 0.9056,
+   "recall": 0.882,
+   "f1": 0.8936
+  }
+ },
+ "macro_f1": 0.8024,
+ "micro_f1": 0.8549,
+ "accuracy": 0.8015,
+ "train_minutes": 7.1
+}

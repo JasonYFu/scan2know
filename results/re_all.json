@@ -1,0 +1,14 @@
+{
+ "adaptive_v2": {
+  "condition": "adaptive_v2",
+  "n_train_pairs": 5366,
+  "n_val_pairs": 1938,
+  "tp": 850,
+  "fp": 179,
+  "fn": 119,
+  "tn": 790,
+  "precision": 0.826,
+  "recall": 0.8772,
+  "f1": 0.8509
+ }
+}

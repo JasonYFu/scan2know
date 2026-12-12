@@ -1,0 +1,20 @@
+{
+ "single_signal": {
+  "conf (1-conf_min)": 0.7259774972040636,
+  "rule R1 confusable": 0.5008222789800781,
+  "rule R2 dispersion": 0.6028115340336113
+ },
+ "strategies": {
+  "pure_conf": 0.7259774972040636,
+  "pure_rule": 0.6033104686297222,
+  "fixed_50/50": 0.7353011612914138,
+  "fixed_70/30": 0.7307932496310257,
+  "sat_adaptive": 0.7416072576661277
+ },
+ "best": "sat_adaptive",
+ "meta": {
+  "n_docs": 149,
+  "elapsed_s": 584.9,
+  "label_thr": 0.2
+ }
+}

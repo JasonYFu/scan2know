@@ -1,0 +1,17 @@
+{
+ "n_records": 7957,
+ "auroc_by_strategy": {
+  "raw": 0.7259774972040636,
+  "doc_zscore": 0.5961275369849364,
+  "doc_percentile": 0.6490761488356666,
+  "doc_minmax": 0.7033576607014541,
+  "doc_center": 0.5818814156493983,
+  "hybrid_z": 0.5986115218656207
+ },
+ "best": "raw",
+ "meta": {
+  "n_docs": 149,
+  "elapsed_s": 584.9,
+  "label_thr": 0.2
+ }
+}

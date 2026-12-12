@@ -1,0 +1,26 @@
+{
+ "condition": "full",
+ "n_train": 7957,
+ "budget": null,
+ "per_class": {
+  "HEADER": {
+   "precision": 0.7222,
+   "recall": 0.619,
+   "f1": 0.6667
+  },
+  "QUESTION": {
+   "precision": 0.7599,
+   "recall": 0.8772,
+   "f1": 0.8143
+  },
+  "ANSWER": {
+   "precision": 0.8995,
+   "recall": 0.8981,
+   "f1": 0.8988
+  }
+ },
+ "macro_f1": 0.7933,
+ "micro_f1": 0.8593,
+ "accuracy": 0.8081,
+ "train_minutes": 7.5
+}

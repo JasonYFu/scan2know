@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or the result files, please cite the paper (and the archived release, if you used a specific version)."
+title: "Scan2Know: reference implementation and result files"
+type: software
+authors:
+  - family-names: Yu
+    given-names: Fu
+    orcid: "https://orcid.org/0009-0004-0483-1095"
+    affiliation: "Wuhan Vocational College of Software and Engineering, Wuhan, China"
+    email: fuyu@whvcse.edu.cn
+  - family-names: Ting
+    given-names: Cao
+    orcid: "https://orcid.org/0009-0000-5451-0856"
+    affiliation: "Wuhan Vocational College of Software and Engineering, Wuhan, China"
+    email: caoting@whvcse.edu.cn
+license: MIT
+repository-code: "https://github.com/JasonYFu/scan2know"
+abstract: >-
+  Detector, curation pipeline and downstream evaluation for confidence-aware
+  knowledge curation from Chinese scanned documents. Includes the scripts that
+  produced every table and figure of the accompanying Knowledge-Based Systems
+  submission, plus the JSON result files they emit.
+keywords:
+  - OCR confidence
+  - document AI
+  - knowledge curation
+  - human-in-the-loop
+  - Chinese scanned documents
+preferred-citation:
+  type: article
+  title: "Scan2Know: Confidence-Aware Knowledge Curation from Chinese Scanned Documents for Auditable Domain LLM Fine-tuning"
+  authors:
+    - family-names: Yu
+      given-names: Fu
+    - family-names: Ting
+      given-names: Cao
+  journal: "Knowledge-Based Systems"
+  year: 2026
+  status: submitted

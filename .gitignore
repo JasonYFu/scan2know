@@ -1,0 +1,37 @@
+# --- data and model artefacts (never commit) -------------------------------
+data/
+cache/
+*.pth
+*.pt
+*.bin
+*.safetensors
+field_cache/
+mount-data/
+
+# --- files derived from the XFUND-zh release (CC BY-NC-SA, not redistributed)
+results/poc_records.json
+*.pdf
+*.png
+*.jpg
+
+# --- runs and logs --------------------------------------------------------
+runs/
+logs/
+*.log
+*.tmp
+output/
+
+# --- python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+build_cache_out/
+
+# --- os / editor ----------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
